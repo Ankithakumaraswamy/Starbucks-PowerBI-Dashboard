@@ -2,11 +2,11 @@
 
 An interactive Power BI dashboard that analyses Starbucks beverage nutrition (calories, sugar, caffeine, protein) across 9 menu categories and 33 beverages, built from 242 menu records.
 
-Dashboard Preview "C:\Users\Ankitha K\OneDrive\Documents\Starbucks - PowerBI Project\Images\Dashboard_preview.png"
+![Dashboard Preview](Images/dashboard_preview.png)
 
 ## Project Overview
 
-Starbucks offers a wide menu but calories, sugar and caffeine vary sharply between categories. This dashboard summarises those differences so that a user can quickly see which drinks are high in calories or sugar, which deliver the most caffeine, and how the menu is distributed across categories. Users can filter by protein range and beverage preparation type.
+Starbucks offers a wide menu, but calories, sugar and caffeine vary sharply between categories. This dashboard summarises those differences so that a user can quickly see which drinks are high in calories or sugar, which deliver the most caffeine, and how the menu is distributed across categories. Users can filter by protein range and beverage preparation type.
 
 ## Objectives
 
@@ -22,6 +22,7 @@ Starbucks offers a wide menu but calories, sugar and caffeine vary sharply betwe
 | `data/starbucks.csv` | Nutrition facts per beverage and preparation | 242 rows, 18 columns |
 | `data/directory.csv` | Starbucks store locations worldwide | 25,600 rows, 13 columns |
 
+**Source:** Kaggle (add the exact dataset links here).
 
 **Key columns (starbucks.csv):** Beverage_category, Beverage, Beverage_prep, Calories, Total Fat, Sugars, Protein, Sodium, Caffeine (mg), and others.
 
@@ -83,11 +84,11 @@ RETURN
 ## Project Structure
 
 ```
-Starbucks-PowerBI-Dashboard/
-├── data/
+Starbucks-PowerBI Project/
+├── Dataset/
 │   ├── starbucks.csv
 │   └── directory.csv
-├── images/
+├── Images/
 │   └── (logos, beverage images, dashboard_preview.png)
 ├── Starbucks-analysis.pbix
 └── README.md
@@ -103,9 +104,3 @@ Starbucks-PowerBI-Dashboard/
 ## Inspiration
 
 The visual layout was inspired by a reference dashboard design. The data preparation, DAX measures, chart configuration and analysis were done by me.
-
-## Author
-
-**Ankitha**
-LinkedIn: www.linkedin.com/in/ankitha15
-GitHub: https://github.com/Ankithakumaraswamy
