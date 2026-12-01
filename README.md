@@ -2,8 +2,6 @@
 
 An interactive Power BI dashboard that analyses Starbucks beverage nutrition (calories, sugar, caffeine, protein) across 9 menu categories and 33 beverages, built from 242 menu records.
 
-![Dashboard Preview](Images/dashboard_preview.png)
-
 ## Project Overview
 
 Starbucks offers a wide menu, but calories, sugar and caffeine vary sharply between categories. This dashboard summarises those differences so that a user can quickly see which drinks are high in calories or sugar, which deliver the most caffeine, and how the menu is distributed across categories. Users can filter by protein range and beverage preparation type.
