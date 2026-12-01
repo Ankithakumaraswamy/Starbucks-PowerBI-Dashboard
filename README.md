@@ -61,7 +61,8 @@ Starbucks offers a wide menu, but calories, sugar and caffeine vary sharply betw
 ## DAX Measures Used
 
 ```
-Avg Calories = AVERAGE(starbucks[Calories])
+Avg Caffeine = AVERAGE(starbucks[Caffeine (mg)])
+same for calories and sugar
 
 Total Beverages = DISTINCTCOUNT(starbucks[Beverage])
 
