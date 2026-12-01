@@ -2,8 +2,7 @@
 
 An interactive Power BI dashboard that analyses Starbucks beverage nutrition (calories, sugar, caffeine, protein) across 9 menu categories and 33 beverages, built from 242 menu records.
 
-![Dashboard Preview](<img width="1147" height="642" alt="Dashboard_preview" src="https://github.com/user-attachments/assets/b79e0902-c414-4aee-a4e0-b4f67d5a8ac7" />
-)
+Dashboard Preview "C:\Users\Ankitha K\OneDrive\Documents\Starbucks - PowerBI Project\Images\Dashboard_preview.png"
 
 ## Project Overview
 
